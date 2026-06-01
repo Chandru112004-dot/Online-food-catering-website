@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Delivery Services in Karnataka|MasttOnlineMeal.com</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<style>
+    body {
+        background: url('https://images.pexels.com/photos/2802527/pexels-photo-2802527.jpeg');
+        background-size: 100%;
+
+
+    }
+
+    .navbar ul {
+        display: flex;
+    }
+
+    .navbar {
+        position: relative;
+        display: flex;
+        align-items: center;
+        top: 0px;
+    }
+
+    .navbar::before {
+        background-color: #000000;
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        padding-top: 0px;
+        z-index: -1;
+        opacity: 0.4;
+        content: "";
+
+    }
+
+    .navbar ul li {
+        list-style: none;
+        font-size: 1.5rem;
+
+
+    }
+
+    .navbar ul li a {
+        color: blue;
+        display: block;
+        padding: 25px 25px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-size: 3rem;
+        justify-content: center;
+    }
+
+    .navbar ul li a:hover {
+        color: black;
+        background-color: rgb(204, 15, 15);
+    }
+
+    #home {
+        display: flex;
+        flex-direction: column;
+        padding: 5px 200px;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 2rem;
+        display: 200px;
+        top: 0px;
+        left: 0px;
+    }
+
+    #home::before {
+
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        z-index: -1;
+        opacity: 0.89;
+        content: "";
+        background-repeat: no-repeat;
+        top: 0px;
+        left: 0px;
+    }
+
+    #home h1 {
+        color: rgb(209, 45, 45);
+        text-align: center;
+    }
+
+    .h-primary {
+        font-size: 15.5rem;
+        padding: 12px;
+        margin: 120px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        justify-content: center;
+        color: rgb(212, 51, 51);
+        
+
+    }
+
+    .btn {
+        padding: 25px;
+        width: 300px;
+        font-size: 3.5rem;
+        cursor: pointer;
+        border: 5px solid black;
+        background-color: brown;
+        border-radius: 24px;
+        margin: 30px;
+    }
+
+    .btn:hover {
+        color: red;
+        background-color: greenyellow;
+    }
+
+    #home p {
+        color: rgb(231, 33, 33);
+        text-align: center;
+        font-size: 2.9rem;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    .services-container h1 {
+        text-align: center;
+        color: rgb(227, 21, 21);
+    }
+
+    .h-secondary {
+        font-size: 4.5rem;
+        padding: 12px;
+        color: rgb(219, 21, 21);
+        text-align: center;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .services {
+        margin: 35px;
+        display: flex;
+
+    }
+
+    .box p {
+        color: black;
+        text-align: center;
+        font-size: 3.3rem;
+    }
+
+    .services .box {
+        border: 2px solid red;
+        background-color: rgb(198, 28, 28);
+        margin: 5px 54px;
+        border-radius: 60px;
+
+    }
+
+    .services .box img {
+        height: 595px;
+        margin: auto;
+        display: block;
+    }
+
+    .services .box p {
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    #clients {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #client-section {
+        height: 300px;
+    }
+
+    #clients img {
+        height: 360px;
+    }
+
+    .client-item {
+        padding: 40px;
+        margin: 15px;
+    }
+
+    #logo img {
+        height: 212px;
+        width: 225px;
+    }
+
+    .h1-primary {
+        font-size: 17.5rem;
+        padding: 959px;
+        margin: 120px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        text-align: center;
+        color: white;
+
+    }
+
+    .center1 {
+        text-align: center;
+        justify-content: center;
+        background-color: black;
+        color: white;
+        padding: 10px;
+        font-size: 73px;
+
+    }
+
+    .form-group input {
+
+        justify-content: center;
+        text-align: center;
+        width: 2990px;
+        padding: 50px;
+        display: block;
+        font-size: 50px;
+        margin: 10px;
+        border-radius: 20px;
+        font-size: 80px;
+        border: 10px solid black;
+    }
+
+    .btn1 {
+        background-color: lightgreen;
+        width: 1000px;
+        padding: 40px;
+        border-radius: 20px;
+        font-size: 60px;
+        color: black;
+        margin: 20px;
+        border: 10px solid black;
+        justify-content: center;
+    }
+
+    .btn1:hover {
+        background-color: white;
+        color: red;
+        cursor: pointer;
+    }
+
+    .boxform{
+        display: flex;
+        margin: 60px 60px 60px 60px;
+    
+        justify-content: center;
+    }
+    #address{
+        justify-content: center;
+    }
+    form{
+            display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    
+     
+    }
+    .h1-primary center{
+        padding: 200px;
+    }
+    
+</style>
+
+<body>
+    <nav class="navbar">
+        <div id="logo">
+            <img src="swiggy.png" alt="OnlineMeal.com">
+        </div>
+        <ul>
+            <li class="item"><a href="#">Home</a></li>
+            <li class="item"><a href="#">Services</a></li>
+            <li class="item"><a href="#">About Us</a></li>
+            <li class="item"><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+    <section id="home">
+        <h1 class="h-primary">Welcome to masttOnlineMeal</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere eos eligendi soluta qui quam. Enim itaque
+            soluta architecto accusantium ratione.</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere eos eligendi soluta qui quam.</p>
+        <button class="btn">Order now</button>
+
+    </section>
+    <section class="services-container">
+        <h1 class="h-primary center">Our Services</h1>
+        <div class="services">
+            <div class="box">
+                <img src="dosa.png" alt="">
+                <h2 class="h-secondary center">Food Catering</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tempora deserunt eum in reiciendis vero
+                    incidunt culpa quibusdam corporis numquam optio! Quas voluptatibus ad nisi.Lorem ipsum dolor, sit
+                    amet consectetur adipisicing elit. Voluptatum delectus enim neque accusamus! Adipisci eius atque
+                    vitae? Ea, odio maxime.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus alias
+                    quos corrupti eaque minus.</p>
+            </div>
+            <div class="box">
+                <img src="meal.png" alt="">
+                <h2 class="h-secondary center">Bulk Ordering</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad enim aliquam ut, odit architecto vitae
+                    voluptatem laudantium deserunt. Quidem optio libero ex cum ratione?Lorem ipsum, dolor sit amet
+                    consectetur adipisicing elit. Molestias commodi aut dolores quisquam exercitationem! Odit tempore
+                    hic dicta delectus modi, consectetur eum suscipit nemo sunt quo impedit assumenda fuga quasi
+                    mollitia ut optio aliquam.</p>
+            </div>
+            <div class="box">
+                <img src="delivery boy.png" alt="">
+                <h2 class="h-secondary center">Food Ordering</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa ipsum assumenda iusto praesentium
+                    ipsa? Tempore aspernatur magnam, molestias ratione minus voluptates aliquid eius? Mollitia.Lorem
+                    ipsum dolor, sit amet consectetur adipisicing elit. Adipisci inventore reprehenderit suscipit
+                    dolores animi sunt molestiae dignissimos laborum accusantium doloribus.Lorem ipsum dolor sit amet
+                    consectetur adipisicing elit. Repellendus alias quos corrupti eaque minus.</p>
+            </div>
+
+        </div>
+    </section>
+    <!-- Client-section -->
+    <section id="client-section">
+        <h1 class="h-primary center">Our Clients</h1>
+        <div id="clients">
+            <div class="client-item">
+                <img src="amazon logo.png" alt="Our Client">
+            </div>
+            <div class="client-item">
+                <img src="zom.png" alt="Our Client">
+            </div>
+            <div class="client-item">
+                <img src="swiggy.png" alt="Our Client">
+            </div>
+            <div class="client-item">
+                <img src="flip.png" alt="Our Client">
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h1 class="h1-primary center"></h1>
+        </section>
+        <section id="contac">
+            <div id="contact-box">
+            <div class="boxform">
+                <form action="">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" name="name" id="name" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Email:</label>
+                        <input type="email" name="Email" id="name" placeholder="Enter your Email">
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Phone no:</label>
+                        <input type="number" name="Phone no" id="phone" placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Address:</label>
+                        <input type="text" name="Address" id="Address" placeholder="Enter your address">
+                    </div>
+                    <button class="btn1">Register now</button>
+                </form>
+            </div>
+        </section>
+    </section>
+    <footer>
+        <div class="center1">
+            Copyright &copy; www.masttOnlineMeal.com. All rights are reserved!
+        </div>
+    </footer>
+</body>
+
+</html>
